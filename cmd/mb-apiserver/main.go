@@ -8,6 +8,7 @@ package main
 
 import (
 	"github.com/onexstack/miniblog/cmd/mb-apiserver/app"
+	_ "go.uber.org/automaxprocs"
 	"os"
 )
 
